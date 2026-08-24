@@ -1,0 +1,39 @@
+{
+  "name": "knots-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@datastax/astra-db-ts": "2.3.0",
+    "@langchain/textsplitters": "1.0.1",
+    "@tailwindcss/postcss": "4.3.3",
+    "bcryptjs": "3.0.3",
+    "framer-motion": "13.1.1",
+    "groq-sdk": "1.5.0",
+    "jose": "6.2.9",
+    "lucide-react": "1.33.0",
+    "next": "16.3.2",
+    "unpdf": "1.8.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "postcss": "8.5.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

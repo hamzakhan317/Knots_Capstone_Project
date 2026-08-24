@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --background: #07090d;
+  --foreground: #f4f7fb;
+  --muted: #8c96a8;
+  --panel: rgba(13, 17, 24, 0.78);
+  --panel-strong: #0d1118;
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #7c5cff;
+  --accent-2: #19d3ae;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(124, 92, 255, 0.12), transparent 28%),
+    radial-gradient(circle at 85% 15%, rgba(25, 211, 174, 0.08), transparent 25%),
+    var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.35);
+}
+
+.glass {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,.12);
+  border-radius: 999px;
+}
+
+.markdown p {
+  margin: 0 0 0.8rem;
+}
+
+.markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  margin: 1rem 0 .55rem;
+  font-weight: 700;
+}
+
+.markdown ul,
+.markdown ol {
+  margin: .5rem 0 .8rem 1.25rem;
+}
+
+.markdown li {
+  margin: .25rem 0;
+}
+
+.markdown code {
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(255,255,255,.05);
+  border-radius: 6px;
+  padding: .12rem .3rem;
+  font-size: .88em;
+}
+
+.markdown pre {
+  overflow-x: auto;
+  border: 1px solid rgba(255,255,255,.08);
+  background: #080b10;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: .8rem 0;
+}
+
+.markdown pre code {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.markdown a {
+  color: #a996ff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown blockquote {
+  border-left: 3px solid rgba(124,92,255,.7);
+  padding-left: 1rem;
+  color: #aab3c3;
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: .8rem 0;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid rgba(255,255,255,.08);
+  padding: .5rem .65rem;
+  text-align: left;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: .35; transform: scale(.95); }
+  50% { opacity: .8; transform: scale(1.05); }
+}
+
+.glow-dot {
+  animation: pulseGlow 2.4s ease-in-out infinite;
+}

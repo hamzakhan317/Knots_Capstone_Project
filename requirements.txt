@@ -1,0 +1,4 @@
+# Knots AI is a Node.js/TypeScript application.
+# There are no Python dependencies.
+# Install JavaScript dependencies with:
+# npm install
